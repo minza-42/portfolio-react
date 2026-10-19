@@ -1,13 +1,13 @@
 @use 'variables' as *;
 
 @media (max-width: 768px) {
-  // Root
+  /* Root */
 
   #root {
     padding: 0 1.2rem;
   }
 
-  // Header
+  /* Header */
 
   .header {
     display: grid;
@@ -74,7 +74,7 @@
     background: $text-primary;
   }
 }
-  // Hero
+  /* Hero */
 
   .hero {
     grid-template-columns: 1fr;
@@ -88,7 +88,7 @@
     line-height: 1.1;
   }
 
-  // About
+  /* About */
 
 .about {
   padding: 4rem 0;
@@ -145,7 +145,7 @@
   padding: 1rem;
 }
 
-  // Projects
+  /* Projects */
 
   .projects {
     padding-top: 2rem;
@@ -167,7 +167,7 @@
     min-height: auto;
   }
 
-  // Skills
+  /* Skills */
 .skills {
   padding: 4rem 0;
 }
@@ -176,7 +176,7 @@
   grid-template-columns: 1fr 1fr;
 }
 
-// Contact
+/* Contact */
 .contact {
   padding: 4rem 0;
 }
@@ -199,7 +199,7 @@
   font-size: 16px;
 }
 
-// Footer
+/* Footer */
 
   .footer {
     margin-top: 2rem;
@@ -235,7 +235,7 @@
   }
 }
 
-// iPad Mini and tablets
+/* iPad Mini and tablets */
 @media (min-width: 481px) and (max-width: 768px) {
   .footer-navigation {
     grid-template-columns: repeat(5, minmax(0, 1fr));

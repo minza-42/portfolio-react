@@ -160,7 +160,7 @@
       transform: translateY(-2px);
     }
 
-    // JavaScript
+    /* JavaScript */
     &[data-tag='JavaScript']:hover,
     &[data-tag='JavaScript'].active {
       color: #faea76;
@@ -168,7 +168,7 @@
       background: rgba(247, 223, 30, 0.08);
     }
 
-    // HTML
+    /* HTML */
     &[data-tag='HTML']:hover,
     &[data-tag='HTML'].active {
       color: #e34f26;
@@ -176,7 +176,7 @@
       background: rgba(227, 79, 38, 0.08);
     }
 
-    // CSS
+    /* CSS */
     &[data-tag='CSS']:hover,
     &[data-tag='CSS'].active {
       color: #1572b6;
@@ -184,7 +184,7 @@
       background: rgba(21, 114, 182, 0.08);
     }
 
-    // PHP
+    /* PHP */
     &[data-tag='PHP']:hover,
     &[data-tag='PHP'].active {
       color: #a78bfa;
@@ -192,7 +192,7 @@
       background: rgba(167, 139, 250, 0.08);
     }
 
-    // TypeScript
+    /* TypeScript */
     &[data-tag='TypeScript']:hover,
     &[data-tag='TypeScript'].active {
       color: #80b8f3;
@@ -200,7 +200,7 @@
       background: rgba(49, 120, 198, 0.08);
     }
 
-    // React
+    /* React */
     &[data-tag='React']:hover,
     &[data-tag='React'].active {
       color: #bbe0eb;
