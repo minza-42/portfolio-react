@@ -92,7 +92,7 @@ Vite visar den lokala adressen i terminalen.
 
 Portfolion planerades i Figma med skisser för mobil och desktop innan implementationen påbörjades. Designen implementerades därefter med responsiv styling.
 
-Den färdiga webbplatsen har utvecklats under arbetets gång. Eventuella skillnader mellan den ursprungliga designen och slutresultatet bör beskrivas här.
+Den största förändringen var beslutet att lägga till en profilbild på mig själv. Från början ville jag inte ha det, men insåg att ett ansikte gör portfolion mer personlig, skapar ett trevligare första intryck och kopplar mig som person till mina projekt.
 
 **Figma:** [Visa designskisserna](https://www.figma.com/design/SnOGLzYllf1rZ1d3ry0z75/Portfolio?node-id=0-1&t=6vPGNCBqhTZK96BV-1)
 
